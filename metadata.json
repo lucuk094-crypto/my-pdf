@@ -1,0 +1,6 @@
+{
+  "name": "My PDF - Alat PDF Lengkap & Editor AI",
+  "description": "Aplikasi PDF lengkap 100% gratis tanpa login: gabung, pisah, kompres, konversi, tanda tangan, proteksi, OCR, dan ringkasan AI. Dikembangkan oleh Van313 | Official.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
